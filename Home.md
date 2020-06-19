@@ -1,1 +1,1 @@
-Welcome to the Office365-REST-Python-Client wiki!
+Welcome to the `Office365-Python-Client` wiki!
