@@ -49,17 +49,15 @@ certificate_path - path to a PEM encoded certificate private key
 
 
 ```
-app_settings = {
-    'url': 'https://contoso.sharepoint.com/',  
+site_url = 'https://contoso.sharepoint.com',  
+
+cert_settings = {
     'client_id': '51d03106-4726-442c-86db-70b32fa7547f', 
     'thumbprint': "6B36FBFC86FB1C019EB6496494B9195E6D179DDB",
-    'certificate_path': 'cert.pem'
+    'cert_path': 'mycert.pem'
 }
 
-ctx = ClientContext.connect_with_certificate(app_settings['url'],
-                                             app_settings['client_id'],
-                                             app_settings['thumbprint'],
-                                             app_settings['certificate_path'])
+ctx = ClientContext(site_url).with_client_certificate('contoso.onmicrosoft.com', **cert_settings)
 
 current_web = ctx.web
 ctx.load(current_web)
