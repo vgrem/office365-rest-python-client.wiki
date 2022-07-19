@@ -56,7 +56,8 @@ from office365.runtime.auth.ClientCredential import ClientCredential
 from office365.sharepoint.client_context import ClientContext
 
 
-ctx = ClientContext.connect_with_credentials(site_url, ClientCredential(client_id, client_secret))
+creds = ClientCredential(client_id, client_secret)
+ctx = ClientContext(site_url).with_credentials(creds)
 web = ctx.web
 ctx.load(web)
 ctx.execute_query()
