@@ -52,7 +52,7 @@ client_id = "--client id goes here--"
 client_secret = "-- secret goes here--"
 site_url = "https://example.sharepoint.com/"
 
-from office365.runtime.auth.ClientCredential import ClientCredential
+from office365.runtime.auth.Client_Credential import ClientCredential
 from office365.sharepoint.client_context import ClientContext
 
 
