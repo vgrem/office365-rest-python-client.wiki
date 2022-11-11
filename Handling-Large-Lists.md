@@ -8,7 +8,7 @@ items = large_list.items.items.get().execute_query()
 
 by default will return items for the first page ( which in terms of `items `endpoint is `100`) 
 
-If you prefer to return _all_ the items in a collection, `ClientObjectCollection.get_all()` method could be utilized instead of ClientObjectCollection.get():
+If you prefer to return _all_ the items in a collection, `ClientObjectCollection.get_all()` method could be utilized instead of `ClientObjectCollection.get()`:
 
 ```python
 from office365.sharepoint.client_context import ClientContext
