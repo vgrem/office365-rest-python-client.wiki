@@ -14,7 +14,7 @@ For demonstration purposes we will create a self signed certificate via Azure Cl
   
 #### Register your certificate with Azure AD
 
-You can associate the certificate-based credential with the client application in Azure AD from the Azure portal. To associate the credential, follow [official docs](https://docs.microsoft.com/en-us/azure/cosmos-db/certificate-based-authentication#register-your-certificate-with-azure-ad) steps
+You can associate the certificate-based credential with the client application in Azure AD from the Azure portal. To associate the credential, follow [official docs](https://learn.microsoft.com/en-us/sharepoint/dev/solution-guidance/security-apponly-azuread) steps.
 
 
 #### Grant permissions
