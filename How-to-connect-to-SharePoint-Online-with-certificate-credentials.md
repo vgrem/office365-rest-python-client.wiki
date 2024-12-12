@@ -49,7 +49,7 @@ certificate_path - path to a PEM encoded certificate private key
 
 
 ```
-site_url = 'https://contoso.sharepoint.com',  
+site_url = 'https://contoso.sharepoint.com'
 
 cert_settings = {
     'client_id': '51d03106-4726-442c-86db-70b32fa7547f', 
